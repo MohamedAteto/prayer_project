@@ -6,3 +6,5 @@ class PrayerModel {
     return PrayerModel(prayerModel: json["data"]["timings"]);
   }
 }
+
+/// adddd
